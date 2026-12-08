@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Bonjour Android</string>
+    <string name="titre">Bienvenue !</string>
+    <string name="hint_prenom">Votre prénom</string>
+    <string name="btn_saluer">Dire bonjour</string>
+    <string name="btn_reset">Remettre à zéro</string>
+    <string name="logo_description">Logo de l\'application</string>
+    <string name="message_bonjour">Bonjour, %1$s !</string>
+    <string name="compteur">Nombre de clics : %1$d</string>
+    <string name="erreur_prenom_vide">Écrivez d\'abord votre prénom</string>
+</resources>
